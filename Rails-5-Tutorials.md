@@ -18,4 +18,6 @@
 
 [A10 - Unvalidated Redirects and Forwards](./A10-Unvalidated-Redirects-and-Forwards)
 
-[Extras - Mass Assignment](https://github.com/OWASP/railsgoat/wiki/R4-Extras-Mass-Assignment)
+[Extras - Mass Assignment](./R4-Extras-Mass-Assignment)
+
+[Extras - URLs vs URIs](./Extras---URLs-vs-URIs)
