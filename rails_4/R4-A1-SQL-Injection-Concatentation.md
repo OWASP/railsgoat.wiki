@@ -11,24 +11,22 @@ Within app/controllers/users_controller.rb
 ```ruby
   def update
     message = false
-    # VULNERABLE CODE, ON THE NEXT LINE (WHERE STATEMENT)
-    user = User.where("user_id = '#{params[:user][:user_id]}'").first
+
+    user = User.where("id = '#{params[:user][:id]}'")[0]
+
     if user
-      user.skip_user_id_assign = true
-      user.skip_hash_password = true
       user.update_attributes(user_params_without_password)
-      if !(params[:user][:password].empty?) && (params[:user][:password] == params[:user][:password_confirmation])
-        user.skip_hash_password = false
+      if params[:user][:password].present? && (params[:user][:password] == params[:user][:password_confirmation])
         user.password = params[:user][:password]
       end
       message = true if user.save!
       respond_to do |format|
-        format.html { redirect_to user_account_settings_path(:user_id => current_user.user_id) }
-        format.json { render :json => {:msg => message ? "success" : "false "} }
+        format.html { redirect_to user_account_settings_path(user_id: current_user.id) }
+        format.json { render json: {msg: message ? "success" : "false "} }
       end
     else
       flash[:error] = "Could not update user!"
-      redirect_to user_account_settings_path(:user_id => current_user.user_id)
+      redirect_to user_account_settings_path(user_id: current_user.id)
     end
   end
 ```
@@ -106,13 +104,13 @@ In this instance, the more secure route would be to reference the current_user o
 ...However, since we are discussing fixing vulnerable SQL queries, let's discuss parameterized queries. Parameterized queries separate the SQL Query from the dynamic and often untrusted data. You could replace the string interpolated value with the following query and effectively separate the query from untrusted data:
 
 ```ruby
-User.where("user_id = ?", params[:user][:user_id]).first
+User.where("id = ?", params[:user][:user_id]).first
 ```
 
 Or more idiomatically in Rails:
 
 ```ruby
-User.find_by(user_id: params[:user][:user_id])
+User.find(id: params[:user][:user_id])
 ```
 
 #Hint
