@@ -12,7 +12,7 @@ Within app/controllers/users_controller.rb
   def update
     message = false
 
-    user = User.where("id = '#{params[:user][:id]}'")[0]
+    user = User.where("user_id = '#{params[:user][:id]}'")[0]
 
     if user
       user.update_attributes(user_params_without_password)
@@ -103,13 +103,13 @@ In this instance, the more secure route would be to reference the current_user o
 ...However, since we are discussing fixing vulnerable SQL queries, let's discuss parameterized queries. Parameterized queries separate the SQL Query from the dynamic and often untrusted data. You could replace the string interpolated value with the following query and effectively separate the query from untrusted data:
 
 ```ruby
-User.where("id = ?", params[:user][:user_id]).first
+User.where("user_id = ?", params[:user][:user_id]).first
 ```
 
 Or more idiomatically in Rails:
 
 ```ruby
-User.find(id: params[:user][:user_id])
+User.find(user_id: params[:user][:user_id])
 ```
 
 #Hint
