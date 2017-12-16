@@ -46,9 +46,10 @@ Within the controller we call the method hits_by_ip. This method is actually a s
 
 ### SQL Injection - ATTACK
 
-To resolve this issue, do not interpolate user-provided input into SQL queries. However, it is always a good idea to create a whitelist of acceptable values when writing any code that is intended to be powerful and very flexible but that also leverages user-input to make these potentially security-impacting decisions. Within the Analytics model, we have a method called `parse_field`:
 
 ### SQL Injection - SOLUTION
+
+To resolve this issue, do not interpolate user-provided input into SQL queries. However, it is always a good idea to create a whitelist of acceptable values when writing any code that is intended to be powerful and very flexible but that also leverages user-input to make these potentially security-impacting decisions. Within the Analytics model, we have a method called `parse_field`:
 
 ```ruby
 def self.parse_field(field)
