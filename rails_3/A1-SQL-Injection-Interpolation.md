@@ -46,6 +46,15 @@ Within the controller we call the method hits_by_ip. This method is actually a s
 
 ### SQL Injection - ATTACK
 
+You will need to use an intercepting proxy or otherwise modify the request prior to it being received by the application. Your goal will be to obtain sensitive values from the database - specifically the md5 hashed password of our administrative account.
+
+To get started, login as a **non**-admin user (otherwise, whats the point?). Now, navigate to the analytics page:
+
+[http://localhost:3000/admin/1/analytics](http://localhost:3000/admin/1/analytics)
+
+Type "127.0.0.1" or "::1" into the `Search by IP` field. Click the `User Agent` box, as well.
+
+
 
 ### SQL Injection - SOLUTION
 
