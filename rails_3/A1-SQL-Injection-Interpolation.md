@@ -52,7 +52,7 @@ To get started, login as a **non**-admin user (otherwise, whats the point?). Now
 
 [http://localhost:3000/admin/1/analytics](http://localhost:3000/admin/1/analytics)
 
-Type "127.0.0.1" or "::1" into the `Search by IP` field. Click the `User Agent` box, as well.
+Type `127.0.0.1` or `::1` into the `Search by IP` field. Click the `User Agent` box, as well.
 
 Click enter and initiate the request. Catch and modify the request in your intercepting proxy. Change...
 
