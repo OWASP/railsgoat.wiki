@@ -2,4 +2,4 @@
 
 [Sensitive Data Exposure - Clear-text storage of SSN(s)](./A6-Sensitive-Data-Exposure-Cleartext-Storage-SSNs)
 
-[Sensitive Data Exposure - Model Attributes Exposure](./A6-Sensitive-Data-Exposure-Model-Attributes-Exposure)
+[Sensitive Data Exposure - Model Attributes Exposure](./R5-A6-Sensitive-Data-Exposure-Model-Attributes-Exposure)
