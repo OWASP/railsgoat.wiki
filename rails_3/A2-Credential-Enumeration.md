@@ -37,9 +37,9 @@ Within /app/controllers/sessions_controller.rb:
  18
  19     if user
  20       if params[:remember_me]
- 21         cookies.permanent[:auth_token] = user.auth_token if User.where(:user_id => user.user_id).exists?
+ 21         cookies.permanent[:auth_token] = user.auth_token if User.where(:id => user.id).exists?
  22       else
- 23         session[:user_id] = user.user_id if User.where(:user_id => user.user_id).exists?
+ 23         session[:user_id] = user.id if User.where(:id => user.id).exists?
  24       end
  25       redirect_to path
  26     else
@@ -68,7 +68,7 @@ def create
   end
   
   if user
-    session[:user_id] = user.user_id if User.where(:user_id => user.user_id).exists?
+    session[:user_id] = user.id if User.where(:id => user.id).exists?
     redirect_to home_dashboard_index_path
   else
     flash[:error] =  "Either your username and password is incorrect" #e.message
