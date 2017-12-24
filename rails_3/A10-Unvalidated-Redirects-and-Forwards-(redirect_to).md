@@ -21,7 +21,7 @@ def create
   end
   
   if user
-    session[:user_id] = user.user_id if User.where(:user_id => user.user_id).exists?
+    session[:user_id] = user.id if User.where(:id => user.id).exists?
     redirect_to path
   else
     # Removed this code, just doesn't seem specific enough!
@@ -58,7 +58,7 @@ def create
   # ... snipped
   
   if user
-    session[:user_id] = user.user_id if User.where(:user_id => user.user_id).exists?
+    session[:user_id] = user.id if User.where(:id => user.id).exists?
     redirect_to post_authentication_redirect_path
   else
     # Removed this code, just doesn't seem specific enough!
