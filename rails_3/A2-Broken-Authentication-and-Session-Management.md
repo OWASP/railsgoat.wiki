@@ -1,4 +1,4 @@
-[Credential Enumeration](./A2-Credential-Enumeration)
+[Credential Enumeration](./R5-A2-Credential-Enumeration)
 
 [Lack of Password Complexity](./A2-Lack-of-Password-Complexity)
 
