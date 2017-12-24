@@ -62,7 +62,7 @@ def create
   user = User.new(user_params)
   user.build_benefits_data
   if user.save
-    session[:user_id] = user.user_id
+    session[:user_id] = user.id
     redirect_to home_dashboard_index_path
   else
     @user = user
@@ -78,11 +78,11 @@ The solution is fairly simple, remove the admin attribute from the attr_accessib
 
 ```ruby
 # Note that the permit! method has been removed, and the correct syntax is used
-# Also note that normally we wouldn't need user_id to be passed in but we've done that
+# Also note that normally we wouldn't need id to be passed in but we've done that
 # ...to demonstrate another vulnerability (guess you could call that a hint, huh?)
             
 def user_params
-  params.require(:user).permit(:email, :first_name, :last_name, :user_id, :password, :password_confirmation)
+  params.require(:user).permit(:email, :first_name, :last_name, :id, :password, :password_confirmation)
 end
 ```
 
