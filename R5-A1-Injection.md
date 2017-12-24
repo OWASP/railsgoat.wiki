@@ -2,4 +2,4 @@
 
 [SQL Injection Interpolation & Scope](./A1-SQL-Injection-Interpolation)
 
-[Command Injection](./A1-Command-Injection)
+[Command Injection](./R5-A1-Command-Injection)
