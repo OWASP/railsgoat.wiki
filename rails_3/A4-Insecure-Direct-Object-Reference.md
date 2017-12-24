@@ -8,7 +8,7 @@ Within the app/controllers/work_info_controller.rb file the follow code can be f
 
 ```ruby
 def index
-  @user = User.find_by(id: params[:user_id])
+  @user = User.find_by(user_id: params[:user_id])
   if !(@user) || @user.admin
     flash[:error] = "Sorry, no user with that user id exists"
     redirect_to home_dashboard_index_path
@@ -21,7 +21,7 @@ Instead of using the current_user object which, takes the user ID value from the
 
 ### Insecure Direct Object Reference - ATTACK
 
-Navigate to the work info page, observe your user ID in the URL /users/<:user id>/work_info. Now change it to someone else's user ID.
+Navigate to the work info page, observe your user ID in the URL /users/<:user_id>/work_info. Now change it to someone else's user ID.
 
     Example - /users/2/work_info
 
