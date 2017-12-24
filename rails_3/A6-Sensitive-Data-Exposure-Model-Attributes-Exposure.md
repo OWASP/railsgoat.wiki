@@ -25,7 +25,7 @@ The as_json method referenced in the comments section of the index action exists
 ```ruby
 # Instead of the entire user object being returned, we can use this to filter.
 def as_json
-  super(only: [:user_id, :email, :first_name, :last_name])
+  super(only: [:id, :email, :first_name, :last_name])
 end
 ```
 
@@ -41,8 +41,8 @@ The as_json method referenced in the comments section of the index action exists
     Connection: close
     
     {"admin":false,"created_at":"2014-01-23T16:17:10Z","email":
-    "jack@metacorp.com","first_name":"Jack","id":2,"last_name":"Mannino","password":
-    "b46dd2888a0904972649cc880a93f4dd","updated_at":"2014-01-23T16:17:10Z","user_id":2}
+    "mike@metacorp.com","first_name":"Mike","id":5,"last_name":"McCabe","password":
+    "b46dd2888a0904972649cc880a93f4dd","updated_at":"2014-01-23T16:17:10Z","id":5}
 
 Note that all attributes associated with this user are returned via the API.
 
@@ -64,7 +64,7 @@ Upon uncommenting the `as_json` method within the User model, the `as_json` meth
 
 ```ruby
 def as_json
-  super(only: [:user_id, :email, :first_name, :last_name])
+  super(only: [:id, :email, :first_name, :last_name])
 end
 ```
 
@@ -79,7 +79,7 @@ The response from the API should look like:
     X-Runtime: 0.092768
     Connection: close
     
-    {"email":"jack@metacorp.com","first_name":"Jack","last_name":"Mannino","user_id":2}
+    {"email":"mike@metacorp.com","first_name":"Mike","last_name":"McCabe","id":5}
 
 # Hint
 
