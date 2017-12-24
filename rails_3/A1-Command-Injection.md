@@ -17,7 +17,7 @@ def upload
   else
     flash[:error] = "Something went wrong"
   end
-  redirect_to user_benefit_forms_path(:user_id => current_user.user_id)
+  redirect_to user_benefit_forms_path(:user_id => current_user.id)
 end
 ```
 Within `app/models/benefits.rb`:
