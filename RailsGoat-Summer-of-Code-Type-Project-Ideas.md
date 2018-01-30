@@ -6,11 +6,9 @@ Hopefully we can be part of another SOC program. See possibles below.
 Here are my current idea list.
 
  * Support OWASP Top Ten [2010, 2017] versions.
-   * Found this in README file: **Conversion to the OWASP Top Ten 2013 completed in November, 2013.*
-     * REF: https://github.com/OWASP/railsgoat/blob/master/README.md
+   * Found this in [README](https://github.com/OWASP/railsgoat/blob/master/README.md)  file: *Conversion to the OWASP Top Ten 2013 completed in November, 2013.*
  * Add Devise support to RailsGoat based on issue: https://github.com/OWASP/railsgoat/issues/207
- * Merge "Security on Rails"'s lunchedin examples into RailsGoat. **Need to get permission from publisher.**
-   * Book: https://pragprog.com/book/fr_secure/security-on-rails
+ * Merge ["Security on Rails" book](https://pragprog.com/book/fr_secure/security-on-rails)'s lunchedin examples into RailsGoat. **Need to get permission from publisher.**
  * Create easy Virtual Machine which contains RailsGoat so it can be used in Capture-The-Flag competitions.
  * Add more functional/GUI tests.
 
