@@ -15,7 +15,8 @@ Here are my current idea list.
  * Add more functional/GUI tests.
 
 Possible programs to be part of:
- * As GSOC 2018/Rails subproject: https://summerofcode.withgoogle.com
+ * As GSOC/Rails subproject: 
+   * 2018: https://summerofcode.withgoogle.com
    * 2017: http://weblog.rubyonrails.org/2017/3/2/google-summer-of-code-2017
    * 2015: https://github.com/railsgsoc/ideas/wiki/2015-Ideas
    * 2014: Tips: https://opensource.googleblog.com/2014/08/tips-and-tricks-from-google-summer-of.html
