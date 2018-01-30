@@ -41,3 +41,11 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * OWASP/GSOC/Group: https://groups.google.com/forum/#!forum/owasp-gsoc
  * GSOC: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
  * RailsGoat/Twitter: https://twitter.com/railsgoat
+
+# SOC/RailsGoat Roles
+ * Students for RailsGoat projects
+ * OWASP Mentors for RailsGoat projects
+ * OWASP/Backup Mentors for RailsGoat projects
+ * OWASP Project Leader(s) for RailsGoat projects
+ * Application or Module Maintainer for RailsGoat
+ * OWASP/GSOC Admin, OWASP Organization Admins
