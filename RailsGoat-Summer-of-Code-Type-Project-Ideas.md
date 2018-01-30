@@ -17,6 +17,7 @@ Here are my current idea list.
 Possible programs to be part of:
  * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
    * **Above web site says that OWASP applied to GSOC 2018. Waiting for GSOC orgs announcement.**
+   * [Draft Template: OWASP/GSOC Project Ideas](./https://github.com/OWASP/railsgoat/wiki/OWASP-RailsGoat-Ideas-Page-(Draft))
    * Also says subject submittal are from March 12-27, 2018.
  * As GSOC/Rails subproject: 
    * 2018: https://summerofcode.withgoogle.com
