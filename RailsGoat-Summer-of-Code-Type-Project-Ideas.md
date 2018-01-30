@@ -3,7 +3,7 @@ We are collecting RailsGoat Summer of Code-Type project ideas.
 **NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
 Hopefully we can be part of another SOC program. See possibles below.
 
-Here are my current idea list.
+# Here are my current idea list
 
  * Support OWASP Top Ten [2010, 2017] versions.
    * Found this in [README](https://github.com/OWASP/railsgoat/blob/master/README.md)  file: *Conversion to the OWASP Top Ten 2013 completed in November, 2013.*
@@ -12,7 +12,7 @@ Here are my current idea list.
  * Create easy Virtual Machine which contains RailsGoat so it can be used in Capture-The-Flag competitions.
  * Add more functional/GUI tests.
 
-Possible programs to be part of:
+# Possible programs to be part of
  * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
    * **Above web site says that OWASP applied to GSOC 2018. Waiting for GSOC orgs announcement.**
    * [Draft Template: OWASP/GSOC Project Ideas](./https://github.com/OWASP/railsgoat/wiki/OWASP-RailsGoat-Ideas-Page-(Draft))
@@ -32,3 +32,12 @@ Possible programs to be part of:
  * Ruby SOC: **Unclear if active**: https://www.linkedin.com/company/ruby-summer-of-code
 
 Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
+
+# Ways to Communicate: (Sorted by preference)
+ * Slack: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
+ * RG-SOC: Mailing List: (NEW)
+ * Github Issues: https://github.com/OWASP/railsgoat/issues
+ * OWASP/GSOC/IRC: OWASP-GSOC
+ * OWASP/GSOC/Group: https://groups.google.com/forum/#!forum/owasp-gsoc
+ * GSOC: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
+ * RailsGoat/Twitter: https://twitter.com/railsgoat
