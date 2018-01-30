@@ -10,3 +10,5 @@
 [Rails 4 - Tutorials](./Rails-4-Tutorials)
 
 [Rails 5 - Tutorials](./Rails-5-Tutorials)
+
+[RailsGoat Summer of Code-Type Project Ideas](./RailsGoat-Summer-of-Code-Type-Project-Ideas)
