@@ -22,6 +22,8 @@ Possible programs to be part of:
      * GSOC: Next Interested Milestone: **Feb. 12: Organizations announced**
      * GSOC/Rails: **Wait for GSOC orgs announcement**
    * 2017: http://weblog.rubyonrails.org/2017/3/2/google-summer-of-code-2017
+     * 2017/GSOC/Rails: https://summerofcode.withgoogle.com/organizations/5717645027442688
+       * 2017 Ideas: https://github.com/railsgsoc/ideas/wiki/2017-Ideas
    * 2015: https://github.com/railsgsoc/ideas/wiki/2015-Ideas
    * 2014: Tips: https://opensource.googleblog.com/2014/08/tips-and-tricks-from-google-summer-of.html
  * RGSOC 2018 project: https://railsgirlssummerofcode.org
@@ -29,7 +31,4 @@ Possible programs to be part of:
  * Winter of Security: **2016**: https://wiki.mozilla.org/Security/Automation/Winter_Of_Security_2016
  * Ruby SOC: **Unclear if active**: https://www.linkedin.com/company/ruby-summer-of-code
 
-Past programs:
- * 2017/GSOC/Rails: https://summerofcode.withgoogle.com/organizations/5717645027442688
-   * 2017 Ideas: https://github.com/railsgsoc/ideas/wiki/2017-Ideas
- * Pre-2017 GSOC Projects: https://summerofcode.withgoogle.com/archive/
+Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
