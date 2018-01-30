@@ -14,8 +14,7 @@ Expected Results:
  * Working Ruby/Ruby on Rails Code
 
 Getting Started:
- * Check OWASP Railsgoat Github site [4] for more details.
-   * [4]https://github.com/OWASP/railsgoat*
+ * Check OWASP [Railsgoat Github](https://github.com/OWASP/railsgoat) site for more details.
 
 Knowledge Prerequisite:
  * **TBD**
