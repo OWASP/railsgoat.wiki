@@ -17,7 +17,8 @@ Here are my current idea list.
 Possible programs to be part of:
  * As GSOC/Rails subproject: 
    * 2018: https://summerofcode.withgoogle.com
-     * Next Interested Milestone: **Feb. 12: Organizations announced**
+     * GSOC: Next Interested Milestone: **Feb. 12: Organizations announced**
+     * GSOC/Rails: **Wait for GSOC orgs announcement**
    * 2017: http://weblog.rubyonrails.org/2017/3/2/google-summer-of-code-2017
    * 2015: https://github.com/railsgsoc/ideas/wiki/2015-Ideas
    * 2014: Tips: https://opensource.googleblog.com/2014/08/tips-and-tricks-from-google-summer-of.html
