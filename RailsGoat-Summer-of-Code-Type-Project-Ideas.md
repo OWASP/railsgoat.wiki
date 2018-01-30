@@ -23,6 +23,8 @@ Possible programs to be part of:
    * 2015: https://github.com/railsgsoc/ideas/wiki/2015-Ideas
    * 2014: Tips: https://opensource.googleblog.com/2014/08/tips-and-tricks-from-google-summer-of.html
  * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
+   * **Above web site says that OWASP applied to GSOC 2018. Waiting for GSOC orgs announcement.**
+   * Also says subject submittal are from March 12-27, 2018.
  * RGSOC 2018 project: https://railsgirlssummerofcode.org
  * Winter of Security: **2016**: https://wiki.mozilla.org/Security/Automation/Winter_Of_Security_2016
  * Ruby SOC: **Unclear if active**: https://www.linkedin.com/company/ruby-summer-of-code
