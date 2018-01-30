@@ -44,8 +44,11 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
 
 # SOC/RailsGoat Roles
  * Students for RailsGoat projects
+   * TBD
  * OWASP Mentors for RailsGoat projects
+   * TBD
  * OWASP/Backup Mentors for RailsGoat projects
+   * TBD
  * OWASP Project Leader(s) for RailsGoat projects
    * Al Snow (@jasnow)
  * [Application or Module Maintainers for RailsGoat](https://github.com/OWASP/railsgoat/graphs/contributors)
