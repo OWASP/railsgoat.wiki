@@ -1,6 +1,6 @@
 We are collecting RailsGoat Summer of Code-Type project ideas.
 
-**NOTE: As of today (1/30/2018), GSOC organization submit deadline has passed.**
+**NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
 Hopefully we can be part of another SOC program. See possibles below.
 
 Here are my current idea list.
@@ -15,6 +15,9 @@ Here are my current idea list.
  * Add more functional/GUI tests.
 
 Possible programs to be part of:
+ * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
+   * **Above web site says that OWASP applied to GSOC 2018. Waiting for GSOC orgs announcement.**
+   * Also says subject submittal are from March 12-27, 2018.
  * As GSOC/Rails subproject: 
    * 2018: https://summerofcode.withgoogle.com
      * GSOC: Next Interested Milestone: **Feb. 12: Organizations announced**
@@ -22,10 +25,8 @@ Possible programs to be part of:
    * 2017: http://weblog.rubyonrails.org/2017/3/2/google-summer-of-code-2017
    * 2015: https://github.com/railsgsoc/ideas/wiki/2015-Ideas
    * 2014: Tips: https://opensource.googleblog.com/2014/08/tips-and-tricks-from-google-summer-of.html
- * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
-   * **Above web site says that OWASP applied to GSOC 2018. Waiting for GSOC orgs announcement.**
-   * Also says subject submittal are from March 12-27, 2018.
  * RGSOC 2018 project: https://railsgirlssummerofcode.org
+   * Status: Missed Org submittal deadline on 1/28/2018.
  * Winter of Security: **2016**: https://wiki.mozilla.org/Security/Automation/Winter_Of_Security_2016
  * Ruby SOC: **Unclear if active**: https://www.linkedin.com/company/ruby-summer-of-code
 
