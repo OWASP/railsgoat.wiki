@@ -29,6 +29,7 @@ Hopefully we can be part of another SOC program. See possibles below.
  * RGSOC 2018 project: https://railsgirlssummerofcode.org
    * [RGSOC Google Group](https://groups.google.com/forum/#!forum/rails-girls-summer-of-code-community)
    * Status: Missed Org submittal deadline on 1/28/2018.
+   * [2/2/2018: RGSOC Student Applications Opens](https://railsgirlssummerofcode.org/blog/2018-02-01-applications-are-open)
  * Winter of Security: **2016**: https://wiki.mozilla.org/Security/Automation/Winter_Of_Security_2016
  * Ruby SOC: **Unclear if active**: https://www.linkedin.com/company/ruby-summer-of-code
 
