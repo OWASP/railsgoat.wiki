@@ -34,6 +34,7 @@ Hopefully we can be part of another SOC program. See possibles below.
  * Ruby SOC: **Unclear if active**: https://www.linkedin.com/company/ruby-summer-of-code
 
 Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
+ * General How to Contribute to Rails: http://blog.kaspth.com/2015/02/13/start-contributing-to-rails.html
 
 # Ways to Communicate: (Sorted by preference)
  * Slack: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
