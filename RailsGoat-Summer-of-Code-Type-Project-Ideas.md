@@ -64,4 +64,15 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * OWASP/GSOC Admin, OWASP Organization Administrators (must have >= 2 per GSOC Rules)
    * Check bottom of: https://www.owasp.org/index.php/GSoC
  * Program Administrator are Google employees of Google’s Open Source Programs Office.
- 
+
+# Ways to Publicize
+ * Groups: 
+   * OWASP,
+   * ATLRUG (Atlanta Ruby Group), RailsGirls/ATL,
+   * dc404, dc770, 2600,
+   * GT-SECURITY-TALKS, GT-Grey-Hats, Gwinnett Tech Security Group,
+   * GirlsDevelopItATL, "Code for ATL", etc.
+ * Email-based Groups:
+   * rubyonrails-gsoc@googlegroups.com (unclear if "Rails" in general or under "Rails" umbrella)
+   * https://groups.google.com/forum/#!forum/rubyonrails-security (Will sent to head of email group)
+   * http://rubyonrails.org/security (Email: security@rubyonrails.org)
