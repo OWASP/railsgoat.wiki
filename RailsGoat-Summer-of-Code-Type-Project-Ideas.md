@@ -40,10 +40,16 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * Slack: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
  * RG-SOC: Mailing List: (NEW) **Do we need this?**
  * Github Issues: https://github.com/OWASP/railsgoat/issues
- * OWASP/GSOC/IRC: OWASP-GSOC channel on irc.freenode.net
+ * OWASP/GSOC/IRC: #OWASP-GSOC channel on irc.freenode.net
  * OWASP/GSOC/Group: https://groups.google.com/forum/#!forum/owasp-gsoc
  * GSOC: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
+ * GSOC/Announcement Only: https://groups.google.com/forum/#!forum/google-summer-of-code-announce
+ * GSOC IRC: #gsoc on irc.freenode.net
  * RailsGoat/Twitter: https://twitter.com/railsgoat
+ * Google Open Source Blog: https://opensource.googleblog.com
+ * GSOC Web Site: https://summerofcode.withgoogle.com/how-it-works/
+ * GSOC Mentor Wiki: https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Mentor_Summit
+ * List of resources: https://google.github.io/gsocguides/mentor/additional-resources.html
 
 # SOC/RailsGoat Roles
  * Students for RailsGoat projects
