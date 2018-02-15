@@ -3,7 +3,7 @@ We are collecting RailsGoat Summer of Code-Type project ideas.
 **NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
 Hopefully we can be part of another SOC program. See possibles below.
 
-# Here are my current idea list
+# Here are our current idea list (**Please feel free to add more**)
 
  * Support OWASP Top Ten [2010, 2017] versions.
    * Found this in [README](https://github.com/OWASP/railsgoat/blob/master/README.md)  file: *Conversion to the OWASP Top Ten 2013 completed in November, 2013.*
