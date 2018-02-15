@@ -57,3 +57,5 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * [Application or Module Maintainers for RailsGoat](https://github.com/OWASP/railsgoat/graphs/contributors)
  * OWASP/GSOC Admin, OWASP Organization Administrators (must have >= 2 per GSOC Rules)
    * Check bottom of: https://www.owasp.org/index.php/GSoC
+ * Program Administrator are Google employees of Google’s Open Source Programs Office.
+ 
