@@ -70,11 +70,11 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
    * [OWASP/ATL](https://www.meetup.com/OWASP-Atlanta),
    * [ATLRUG (Atlanta Ruby Group)]( https://www.meetup.com/atlantaruby),
    * [RailsGirls/ATL](http://railsgirls.com/atl.html),
-   * dc404, dc770, 2600,
+   * [dc4040](http://dc404.org), [dc770](https://dc770.org), 2600,
    * [GT-SECURITY-TALKS](http://www.iisp.gatech.edu/cyber-lecture), 
    * [GT-Grey-Hats](https://greyhat.gatech.edu), 
-   * Gwinnett Tech Security Group,
-   * GirlsDevelopItATL, "Code for ATL", etc.
+   * Gwinnett Tech Security Group ** Need URL Link **,
+   * [GirlsDevelopItATL](https://www.girldevelopit.com/chapters/atlanta), "Code for ATL", etc.
  * Email-based Groups:
    * rubyonrails-gsoc@googlegroups.com (unclear if "Rails" in general or under "Rails" umbrella)
    * https://groups.google.com/forum/#!forum/rubyonrails-security (Will sent to head of email group)
