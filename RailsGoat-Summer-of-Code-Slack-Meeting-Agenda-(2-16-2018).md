@@ -4,7 +4,7 @@
  * Feb.15-Mar.11: Get Mentors for Railsgoat ideas
  * Mar.12-Mar.27: Students Apply
  * Apr.23: Accepted Student Announced
- * Apr.23-May.13: Community Bonding Period
+ * Apr.23-May.13: GSOC Community Bonding Period
  * May.14: Coding Begins
    * More details at GSOC Timeline: https://developers.google.com/open-source/gsoc/timeline
  * Aug.21: Mentors submit final student evaluations
