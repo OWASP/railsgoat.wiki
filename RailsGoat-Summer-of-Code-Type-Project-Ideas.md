@@ -55,5 +55,5 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * OWASP Coordinator for RailsGoat projects
    * TBD
  * [Application or Module Maintainers for RailsGoat](https://github.com/OWASP/railsgoat/graphs/contributors)
- * OWASP/GSOC Admin, OWASP Organization Admins
+ * OWASP/GSOC Admin, OWASP Organization Administrators (must have >= 2 per GSOC Rules)
    * Check bottom of: https://www.owasp.org/index.php/GSoC
