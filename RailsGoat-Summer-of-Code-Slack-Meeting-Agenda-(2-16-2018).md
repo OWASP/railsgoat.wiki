@@ -1,0 +1,12 @@
+# AGENDA
+## Dates
+ * Feb.12: OWASP and "Rails" projects were accepted to Google Summer of Code.
+ * Feb.15-Mar.11: Get Mentors for Railsgoat ideas
+ * Mar.12-Mar.27: Students Apply
+ * Apr.23: Accepted Student Announced
+ * May.14: Coding Begins
+   * More details at GSOC Timeline: https://developers.google.com/open-source/gsoc/timeline
+ * Aug.21: Mentors submit final student evaluations
+## You can email me (@jasnow) inputs or suggestions and I will add them to wiki.
+## Encourage to add more ideas to [Wiki](https://github.com/OWASP/railsgoat/wiki/RailsGoat-Summer-of-Code-Type-Project-Ideas)
+## Encourage people to volunteer to be mentors.
