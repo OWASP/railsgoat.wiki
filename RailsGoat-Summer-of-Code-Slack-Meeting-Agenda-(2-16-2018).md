@@ -7,6 +7,6 @@
  * May.14: Coding Begins
    * More details at GSOC Timeline: https://developers.google.com/open-source/gsoc/timeline
  * Aug.21: Mentors submit final student evaluations
-## You can email me (@jasnow) inputs or suggestions and I will add them to wiki.
+## You can email me (@jasnow) inputs or suggestions and I will add them to wiki. Or you can just edit the wiki directly.
 ## Encourage to add more ideas to [Wiki](https://github.com/OWASP/railsgoat/wiki/RailsGoat-Summer-of-Code-Type-Project-Ideas)
 ## Encourage people to volunteer to be mentors.
