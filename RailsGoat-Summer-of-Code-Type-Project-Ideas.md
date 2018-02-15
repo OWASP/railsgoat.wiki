@@ -67,10 +67,13 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
 
 # Ways to Publicize
  * Groups: 
-   * OWASP,
-   * ATLRUG (Atlanta Ruby Group), RailsGirls/ATL,
+   * [OWASP/ATL](https://www.meetup.com/OWASP-Atlanta),
+   * [ATLRUG (Atlanta Ruby Group)]( https://www.meetup.com/atlantaruby),
+   * [RailsGirls/ATL](http://railsgirls.com/atl.html),
    * dc404, dc770, 2600,
-   * GT-SECURITY-TALKS, GT-Grey-Hats, Gwinnett Tech Security Group,
+   * [GT-SECURITY-TALKS](http://www.iisp.gatech.edu/cyber-lecture), 
+   * [GT-Grey-Hats](https://greyhat.gatech.edu), 
+   * Gwinnett Tech Security Group,
    * GirlsDevelopItATL, "Code for ATL", etc.
  * Email-based Groups:
    * rubyonrails-gsoc@googlegroups.com (unclear if "Rails" in general or under "Rails" umbrella)
