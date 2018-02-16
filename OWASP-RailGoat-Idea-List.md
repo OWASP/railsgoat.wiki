@@ -4,8 +4,7 @@
    list, as well as some "extras" that the initial project contributors felt
    worthwhile to share. This project is designed to educate both developers,
    as well as security professionals.
-
-# Check [OWASP Railsgoat Github site](https://github.com/OWASP/railsgoat) for more details.
+ * Feel free to check out the [Railsgoat Github site](https://github.com/OWASP/railsgoat) for more details.
 
 # Needs:
  * Student Developers
@@ -13,7 +12,7 @@
  * Techical Advisors
 
 # Expected Results:
- * Working Ruby/Ruby-on-Rails Code
+ * **TBD**
 
 # Getting Started:
  * **TBD**
@@ -21,7 +20,7 @@
 # Knowledge Prerequisite:
  * **TBD**
 
-Proposals from student:
+# Proposals from student:
  * **TBD**
 
 # Mentors:
