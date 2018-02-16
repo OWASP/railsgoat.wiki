@@ -1,4 +1,4 @@
-# Brief Explanation:
+# Brief Explanation
  * RailsGoat is a vulnerable version of the Ruby on Rails Framework from
    versions 3 to 5. It includes vulnerabilities from the OWASP Top 10 2013
    list, as well as some "extras" that the initial project contributors felt
@@ -6,22 +6,22 @@
    as well as security professionals.
  * Feel free to check out the [Railsgoat Github site](https://github.com/OWASP/railsgoat) for more details.
 
-# Needs:
+# Needs
  * Student Developers
  * Mentors
  * Techical Advisors
 
-# Expected Results:
+# Expected Results
  * **TBD**
 
-# Getting Started:
+# Getting Started
  * **TBD**
 
-# Knowledge Prerequisite:
+# Knowledge Prerequisite
  * **TBD**
 
-# Proposals from student:
+# Proposals From Student Developers
  * **TBD**
 
-# Mentors:
+# Mentors
  * **TBD**
