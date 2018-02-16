@@ -12,6 +12,6 @@
  * Aug.21: GSOC Mentors submit final student evaluations
  * October: Mentor Summit at Google
 ## You can email me (@jasnow) inputs or suggestions and I will add them to wiki. Or you can just edit the wiki directly.
-## Encourage to add more ideas to [Wiki](https://github.com/OWASP/railsgoat/wiki/RailsGoat-Summer-of-Code-Type-Project-Ideas) then to migrate idea lists to [OWASP web page](https://www.owasp.org/index.php/GSOC2018_Ideas)
+## Encourage to add more ideas to [Wiki](https://github.com/OWASP/railsgoat/wiki/RailsGoat-Summer-of-Code-Type-Project-Ideas) then we will migrate idea lists to [OWASP web page](https://www.owasp.org/index.php/GSOC2018_Ideas)
  * Reference: https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list.html
-## Encourage people to volunteer to be mentors.
+## Encourage people to volunteer to be mentors and technical advisors.
