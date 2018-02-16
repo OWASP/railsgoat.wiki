@@ -21,6 +21,7 @@ Hopefully we can be part of another SOC program. See possibles below.
    * 2018: https://summerofcode.withgoogle.com
      * GSOC: Next Interested Milestone: **Feb. 12: Organizations announced**
      * GSOC/Rails: **Wait for GSOC orgs announcement**
+       * GSOC/Rails/2018 Idea List: https://github.com/railsgsoc/ideas/wiki/2018-Ideas
    * 2017: http://weblog.rubyonrails.org/2017/3/2/google-summer-of-code-2017
      * 2017/GSOC/Rails: https://summerofcode.withgoogle.com/organizations/5717645027442688
        * 2017 Ideas: https://github.com/railsgsoc/ideas/wiki/2017-Ideas
