@@ -1,5 +1,6 @@
 # AGENDA
 ## [Primary RailsGoat SOC Wiki Page](https://github.com/OWASP/railsgoat/wiki/RailsGoat-Summer-of-Code-Type-Project-Ideas)
+## Introductions
 ## Dates
  * Feb.12: OWASP and "Rails" projects were accepted to Google Summer of Code (GSOC).
  * Feb.15-Mar.11: Get Mentors for Railsgoat ideas
