@@ -9,11 +9,11 @@ You can discuss the ideas posted here in our mailing list. Don't hesitate to sen
 
 Here's some ideas to get you started:
 
- * Support multiple OWASP Top Ten [2010, 2017] versions.
+ * #305: Support multiple OWASP Top Ten [2010, 2017] versions.
    * Found this in [README](https://github.com/OWASP/railsgoat/blob/master/README.md)  file: *Conversion to the OWASP Top Ten 2013 completed in November, 2013.*
- * Create automation to build a Capture-The-Flag competition image (VM, ISO, etc) which contains everything needed, such as [Operating System, Rails Stack, RailsGoat], so RailsGoat can be used in more Capture-The-Flag competitions.
- * Merge ["Security on Rails" book](https://pragprog.com/book/fr_secure/security-on-rails)'s lunchedin examples into RailsGoat. **Need to get permission from publisher.** @jasnow got permission previously.
- * Add Devise support to RailsGoat based on [issue 207](https://github.com/OWASP/railsgoat/issues/207)
+ * #306: Create automation to build a Capture-The-Flag competition image (VM, ISO, etc) which contains everything needed, such as [Operating System, Rails Stack, RailsGoat], so RailsGoat can be used in more Capture-The-Flag competitions.
+ * #307: Merge ["Security on Rails" book](https://pragprog.com/book/fr_secure/security-on-rails)'s lunchedin examples into RailsGoat. **Need to get permission from publisher.** @jasnow got permission previously.
+ * #207: Add Devise support to RailsGoat based on [issue 207](https://github.com/OWASP/railsgoat/issues/207)
  * Add more functional/GUI tests.
 
 # Possible programs to be part of
