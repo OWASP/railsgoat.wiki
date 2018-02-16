@@ -5,6 +5,10 @@ Hopefully we can be part of another SOC program. See possibles below.
 
 # Here are our current idea list (**Please feel free to add more**)
 
+You can discuss the ideas posted here in our mailing list. Don't hesitate to send your original ideas as well!
+
+Here's some ideas to get you started:
+
  * Support multiple OWASP Top Ten [2010, 2017] versions.
    * Found this in [README](https://github.com/OWASP/railsgoat/blob/master/README.md)  file: *Conversion to the OWASP Top Ten 2013 completed in November, 2013.*
  * Create automation to build a Capture-The-Flag competition image (VM, ISO, etc) which contains everything needed, such as [Operating System, Rails Stack, RailsGoat], so RailsGoat can be used in more Capture-The-Flag competitions.
