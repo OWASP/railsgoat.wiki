@@ -56,7 +56,9 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
    * TBD
  * OWASP Mentors for RailsGoat projects
    * TBD
- * OWASP/Backup Mentors for RailsGoat projects
+ * OWASP Backup Mentors for RailsGoat projects
+   * TBD
+ * OWASP RailsGoat Technical Advisors for RailsGoat projects (on-call but no regular duties)
    * TBD
  * OWASP Coordinator/"OWASP Project Leaders" for RailsGoat projects
    * TBD
