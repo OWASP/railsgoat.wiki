@@ -25,4 +25,4 @@ If you have an idea that is not on this list then don't worry, you can still sub
  * RailsGoat is written in Ruby and Ruby-on-Rails, so a good knowledge of this language ecosystem is recommended. Some knowledge of application security would be useful, but not essential.
 
 ## Mentors
- * [Al Snow](jasnow@hotmail.com)
+ * [Al Snow](jasnow@hotmail.com) - OWASP RailsGoat Project Coordinator
