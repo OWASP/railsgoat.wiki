@@ -2,18 +2,17 @@
 
  * We really appreciate your interest in the RailsGoat SOC Initiative.
    While we wait for Google to open up the GSOC student proposal
-   submit time-period, you are enouraged read up about the
-   project on our [wiki](https://github.com/OWASP/railsgoat/wiki/RailsGoat-Summer-of-Code-Type-Project-Ideas)
-   and follow the links under [GSOC 2018/OWASP subproject](https://www.owasp.org/index.php/GSoC).
-     * **Above web site says that OWASP applied to GSOC 2018. Now we know that OWASP was one of the projects selected.**
-     * Here is the current [Draft Template: OWASP/GSOC Project Ideas](https://github.com/OWASP/railsgoat/wiki/OWASP-RailGoat-Idea-List)
-     * Also says GSOC student proposal submit time-period is from March 12-27, 2018.
+   submit time-period (March 12-27, 1018), we encouraged you to read up about the
+   RailsGoat SOC Initiative on this wiki page and follow the links under [OWASP/GSOC 2018 Initiative](https://www.owasp.org/index.php/GSoC).
+     * We see that OWASP applied to GSOC 2018and has been selected. We do not know yet how many students "slots" Google will give OWASP or if we will get any of the slots given.
+     * Here is the current [Draft Template: OWASP/GSOC Project Ideas](https://github.com/OWASP/railsgoat/wiki/OWASP-RailGoat-Idea-List). 
+**We will being moving this text to the above OWASP site** when we each idea is staffed and written up.
 
  * Start thinking about the "idea" or ideas you want to work on.
    You can pick one of the ones in the this wiki or come up
    with one yourself. You will be creating a proposal based
    on the"idea" and submitting it to Google between March 12-27, 2018.
- * Feel free to ask questions in the [RailsGoat Slack channel](TBD).
+ * Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
 
 # Our current Idea List for RailsGoat SOC Initiative
 
@@ -47,6 +46,10 @@ Hopefully we can be part of another SOC program. See possibles below.
  * GSOC Web Site: https://summerofcode.withgoogle.com/how-it-works/
  * GSOC Mentor Wiki: https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Mentor_Summit
  * List of resources: https://google.github.io/gsocguides/mentor/additional-resources.html
+
+# #################################################
+
+# MORE ADMINISTRATIVE
 
 # Possible programs to be part of
  * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
