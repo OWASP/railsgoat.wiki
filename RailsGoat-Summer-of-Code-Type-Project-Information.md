@@ -1,8 +1,21 @@
-# Getting Started with RailsGoat SOC Initative
+# Getting Started with RailsGoat SOC Initiative
 
- * TBD
+ * We really appreciate your interest in the RailsGoat SOC Initiative.
+   While we wait for Google to open up the GSOC student proposal
+   submit time-period, you are enouraged read up about the
+   project on our [wiki](https://github.com/OWASP/railsgoat/wiki/RailsGoat-Summer-of-Code-Type-Project-Ideas)
+   and follow the links under [GSOC 2018/OWASP subproject](https://www.owasp.org/index.php/GSoC).
+     * **Above web site says that OWASP applied to GSOC 2018. Now we know that OWASP was one of the projects selected.**
+     * Here is the current [Draft Template: OWASP/GSOC Project Ideas](https://github.com/OWASP/railsgoat/wiki/OWASP-RailGoat-Idea-List)
+     * Also says GSOC student proposal submit time-period is from March 12-27, 2018.
 
-# Our current Idea List for RailsGoat SOC Initative
+ * Start thinking about the "idea" or ideas you want to work on.
+   You can pick one of the ones in the this wiki or come up
+   with one yourself. You will be creating a proposal based
+   on the"idea" and submitting it to Google between March 12-27, 2018.
+ * Feel free to ask questions in the [RailsGoat Slack channel](TBD).
+
+# Our current Idea List for RailsGoat SOC Initiative
 
 We are collecting RailsGoat Summer of Code-Type project ideas. (**Please feel free to add more**)
 
@@ -19,6 +32,21 @@ Here's some ideas to get you started:
 
 **NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
 Hopefully we can be part of another SOC program. See possibles below.
+
+# Ways to Communicate: (Sorted by preference)
+ * Slack: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
+ * RG-SOC: Mailing List: (NEW) **Do we need this?**
+ * Github Issues: https://github.com/OWASP/railsgoat/issues
+ * OWASP/GSOC/IRC: #OWASP-GSOC channel on irc.freenode.net
+ * OWASP/GSOC/Group: https://groups.google.com/forum/#!forum/owasp-gsoc
+ * GSOC: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
+ * GSOC/Announcement Only: https://groups.google.com/forum/#!forum/google-summer-of-code-announce
+ * GSOC IRC: #gsoc on irc.freenode.net
+ * RailsGoat/Twitter: https://twitter.com/railsgoat
+ * Google Open Source Blog: https://opensource.googleblog.com
+ * GSOC Web Site: https://summerofcode.withgoogle.com/how-it-works/
+ * GSOC Mentor Wiki: https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Mentor_Summit
+ * List of resources: https://google.github.io/gsocguides/mentor/additional-resources.html
 
 # Possible programs to be part of
  * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
@@ -44,22 +72,6 @@ Hopefully we can be part of another SOC program. See possibles below.
 
 Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * General How to Contribute to Rails: http://blog.kaspth.com/2015/02/13/start-contributing-to-rails.html
-
-# Ways to Communicate: (Sorted by preference)
- * Slack: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
- * RG-SOC: Mailing List: (NEW) **Do we need this?**
- * Github Issues: https://github.com/OWASP/railsgoat/issues
- * OWASP/GSOC/IRC: #OWASP-GSOC channel on irc.freenode.net
- * OWASP/GSOC/Group: https://groups.google.com/forum/#!forum/owasp-gsoc
- * GSOC: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
- * GSOC/Announcement Only: https://groups.google.com/forum/#!forum/google-summer-of-code-announce
- * GSOC IRC: #gsoc on irc.freenode.net
- * RailsGoat/Twitter: https://twitter.com/railsgoat
- * Google Open Source Blog: https://opensource.googleblog.com
- * GSOC Web Site: https://summerofcode.withgoogle.com/how-it-works/
- * GSOC Mentor Wiki: https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Mentor_Summit
- * List of resources: https://google.github.io/gsocguides/mentor/additional-resources.html
-
 # SOC/RailsGoat Roles
  * Students for RailsGoat projects
    * TBD
