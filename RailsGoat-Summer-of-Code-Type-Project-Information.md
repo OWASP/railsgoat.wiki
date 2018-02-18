@@ -1,9 +1,10 @@
-We are collecting RailsGoat Summer of Code-Type project ideas.
+# Getting Started with RailsGoat SOC Initative
 
-**NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
-Hopefully we can be part of another SOC program. See possibles below.
+ * TBD
 
-# Here are our current idea list (**Please feel free to add more**)
+# Our current Idea List for RailsGoat SOC Initative
+
+We are collecting RailsGoat Summer of Code-Type project ideas. (**Please feel free to add more**)
 
 You can discuss the ideas posted here in our mailing list. Don't hesitate to send your original ideas as well!
 
@@ -15,6 +16,9 @@ Here's some ideas to get you started:
  * #307: Merge ["Security on Rails" book](https://pragprog.com/book/fr_secure/security-on-rails)'s lunchedin examples into RailsGoat. **Need to get permission from publisher.** @jasnow got permission previously.
  * #207+#243: Add Devise support to RailsGoat based on [issue 207](https://github.com/OWASP/railsgoat/issues/207) and [issue 243](https://github.com/OWASP/railsgoat/issues/243)
  * Add more functional/GUI tests.
+
+**NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
+Hopefully we can be part of another SOC program. See possibles below.
 
 # Possible programs to be part of
  * As GSOC 2018/OWASP subproject: https://www.owasp.org/index.php/GSoC
