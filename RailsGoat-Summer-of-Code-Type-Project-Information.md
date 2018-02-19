@@ -34,8 +34,8 @@ Here's some ideas to get you started:
 Hopefully we can be part of another SOC program. See possibles below.
 
 # Ways to Communicate: (Sorted by preference)
- * Slack: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
- * RG-SOC: Mailing List: (NEW) **Do we need this?**
+ * Slack Channel: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
+ * RG-SOC: Mailing List: **Assuming we will use Slack channel, instead of a Google/Yahoo group.**
  * Github Issues: https://github.com/OWASP/railsgoat/issues
  * OWASP/GSOC/IRC: #OWASP-GSOC channel on irc.freenode.net
  * OWASP/GSOC/Group: https://groups.google.com/forum/#!forum/owasp-gsoc
