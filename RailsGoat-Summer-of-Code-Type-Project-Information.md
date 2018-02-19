@@ -86,6 +86,8 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
    * TBD
  * OWASP RailsGoat Technical Advisors for RailsGoat projects (on-call but no regular duties)
    * [Ken Johnson](ken.johnson@owasp.org) - OWASP RailsGoat Technical Advisor
+ * RailsGoat "Application or Modular Maintainers"
+   * [Contributors](https://railsgoat.cktricky.com)
  * "OWASP Project Leaders" for RailsGoat projects
    * [Ken Johnson](ken.johnson@owasp.org) - Co-lead
    * [Mike McCabe](michael.mccabe@owasp.org) - Co-lead
