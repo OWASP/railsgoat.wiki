@@ -10,7 +10,7 @@
 **We will being moving this text to the above OWASP site** when we each idea is staffed and written up.
 
  * Start thinking about the "idea" or ideas you want to work on.
-   You can pick one of the ones in the this wiki or come up
+   You can pick one of the ones in this wiki or come up
    with one yourself. You will be creating a proposal based
    on the"idea" and submitting it to Google between March 12-27, 2018.
  * Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
