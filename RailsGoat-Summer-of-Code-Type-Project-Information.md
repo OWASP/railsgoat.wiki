@@ -1,4 +1,4 @@
-# Getting Started with RailsGoat SOC Initiative
+# Students Getting Started with RailsGoat SOC Initiative
 
  * We really appreciate your interest in the RailsGoat SOC Initiative.
    While we wait for Google to open up the GSOC student proposal
