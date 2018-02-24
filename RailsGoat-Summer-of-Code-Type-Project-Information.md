@@ -1,4 +1,4 @@
-# Dates
+# Main Milestones
  * Feb.12: OWASP and "Rails" projects were accepted to Google Summer of Code (GSOC).
  * Feb.15-Mar.11: Get Mentors for Railsgoat ideas. Students start to be involved in RailsGoat Community.
  * Mar.12-Mar.27: Students Apply for GSOC
