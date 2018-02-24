@@ -41,6 +41,12 @@ Hopefully we can be part of another SOC program. See possibles below.
  * GSOC Mentor Wiki: https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Mentor_Summit
  * List of resources: https://google.github.io/gsocguides/mentor/additional-resources.html
 
+# Mentors Getting Started with RailsGoat SOC Initiative
+ * Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+ * Register on GSOC website and [OWASP/GSOC Google Group](https://groups.google.com/forum/#!topic/owasp-gsoc/w9zPCaE7WvU) as specified in [OWASP/GSOC wiki](https://www.owasp.org/index.php/GSoC#Mentoring)
+ * Get involve in RailsGoat community. Comment on a RailsGoat [issue](https://github.com/OWASP/railsgoat/issues) or submit a [RailsGoat](https://github.com/OWASP/railsgoat) Pull Request.
+ * Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+
 # #################################################
 
 # MORE ADMINISTRATIVE
