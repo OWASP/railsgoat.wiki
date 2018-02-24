@@ -13,6 +13,8 @@
    You can pick one of the ones in this wiki or come up
    with one yourself. You will be creating a proposal based
    on the"idea" and submitting it to Google between March 12-27, 2018.
+ * Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+ * Get involve in RailsGoat community. Comment on a RailsGoat issue or submit a RailsGoat Pull Request.
  * Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
 
 # Our current Idea List for RailsGoat SOC Initiative
