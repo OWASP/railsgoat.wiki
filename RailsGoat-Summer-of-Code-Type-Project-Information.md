@@ -56,6 +56,7 @@ Hopefully we can be part of another SOC program. See possibles below.
  * Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
  * Register on [OWASP/GSOC Google Group](https://groups.google.com/forum/#!topic/owasp-gsoc/w9zPCaE7WvU) as specified in [OWASP/GSOC wiki](https://www.owasp.org/index.php/GSoC#Mentoring) and ask the OWASP org administrator to send you an invitation to set up a GSOC account before you can log in to the [GSOC website](
 https://summerofcode.withgoogle.com).
+   * Guess at the flow: Mentor => Admin => RailsGoat Project Leaders => Admin => Mentor
  * Get involve in RailsGoat community. Comment on RailsGoat [issues](https://github.com/OWASP/railsgoat/issues), write up a new RailsGoat issue, or submit a [RailsGoat](https://github.com/OWASP/railsgoat) Pull Request.
  * Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
 
