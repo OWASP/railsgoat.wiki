@@ -1,3 +1,12 @@
+# Mentors Getting Started with RailsGoat SOC Initiative
+ 1. I encourage you to **start with these steps** and ask questions/give suggestions in RailsGoat Slack channel or OWASP/GSOC Google Group so we can get ready for student proposals in the near future.
+ 1. Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+ 1. Register on [OWASP/GSOC Google Group](https://groups.google.com/forum/#!topic/owasp-gsoc/w9zPCaE7WvU) as specified in [OWASP/GSOC wiki](https://www.owasp.org/index.php/GSoC#Mentoring) and
+**ask the OWASP org administrator to send you an invitation** to set up a GSOC account before you can log in to the [GSOC website](
+https://summerofcode.withgoogle.com). 
+ 1. Get involve in RailsGoat community. Comment on RailsGoat [issues](https://github.com/OWASP/railsgoat/issues), write up a new RailsGoat issue, or submit a [RailsGoat](https://github.com/OWASP/railsgoat) Pull Request, participant/monitor in RailsGoat Slack channel.
+ 1. Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+
 # Main 2018 GSOC Milestones
  * Feb.12: OWASP and "Rails" projects were accepted to Google Summer of Code (GSOC).
  * Feb.15-Mar.11: Get Mentors for Railsgoat ideas. Students start to be involved in RailsGoat Community.
@@ -51,14 +60,6 @@ Hopefully we can be part of another SOC program. See possibles below.
  * GSOC Web Site: https://summerofcode.withgoogle.com/how-it-works/
  * GSOC Mentor Wiki: https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Mentor_Summit
  * List of resources: https://google.github.io/gsocguides/mentor/additional-resources.html
-
-# Mentors Getting Started with RailsGoat SOC Initiative
- 1. Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
- 1. Register on [OWASP/GSOC Google Group](https://groups.google.com/forum/#!topic/owasp-gsoc/w9zPCaE7WvU) as specified in [OWASP/GSOC wiki](https://www.owasp.org/index.php/GSoC#Mentoring) and
-**ask the OWASP org administrator to send you an invitation** to set up a GSOC account before you can log in to the [GSOC website](
-https://summerofcode.withgoogle.com). Guess at the flow: Mentor => Admin => RailsGoat Project Leaders => Admin => Mentor
- 1. Get involve in RailsGoat community. Comment on RailsGoat [issues](https://github.com/OWASP/railsgoat/issues), write up a new RailsGoat issue, or submit a [RailsGoat](https://github.com/OWASP/railsgoat) Pull Request.
- 1. Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
 
 # #################################################
 
