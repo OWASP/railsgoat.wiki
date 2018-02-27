@@ -3,7 +3,7 @@
 | ROLES | STATE | Count | Date |
 | ----- | ----- | ----- | ---- |
 | Students/Mentors | Groups Asked | 5+ | 2/27/2018@3:03pm |
-| Students/Mentors | Interested | 2 | 2/27/2018@3:03pm |
+| Students/Mentors | People Interested | 2 | 2/27/2018@3:03pm |
 | Mentors | Asked Specific Person  | 6  | 2/27/2018@3:03pm |
 | Mentors | Invited by GSOC | 2 | 2/27/2018@3:03pm |
 | Mentors | Accepted GSOC Invite | 1 | 2/27/2018@3:03pm |
