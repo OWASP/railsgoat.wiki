@@ -94,6 +94,7 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * OWASP Mentors for RailsGoat projects
    * [Frank Rietta](frank@rietta.com)
    * [Ken Johnson](ken.johnson@owasp.org) - "potentially mentor"
+   * [Al Snow](jasnow@hotmail.com) - Non-Technical Mentor and GSOC/OWASP/RailsGoat Coordinator
  * OWASP Backup Mentors for RailsGoat projects
    * TBD
  * OWASP RailsGoat Technical Advisors for RailsGoat projects (on-call but no regular duties)
@@ -103,8 +104,6 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * "OWASP Project Leaders" for RailsGoat projects
    * [Ken Johnson](ken.johnson@owasp.org) - Co-lead
    * [Mike McCabe](michael.mccabe@owasp.org) - Co-lead
- * OWASP Coordinator for RailsGoat projects
-   * [Al Snow](jasnow@hotmail.com)
  * OWASP/GSOC Admin, OWASP Organization Administrators (must have >= 2 per GSOC Rules)
    * Check bottom of: https://www.owasp.org/index.php/GSoC
  * Program Administrator are Google employees of Google’s Open Source Programs Office.
