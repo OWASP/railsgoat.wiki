@@ -2,14 +2,15 @@
 
 | ROLES | STATE | Count | Date |
 | ----- | ----- | ----- | ---- |
-| Students/Mentors | Groups Asked | 5+ | 2/27/2018@3:03pm |
-| Students/Mentors | People Interested | 2 | 2/27/2018@3:03pm |
-| Mentors | Asked Specific Person  | 6  | 2/27/2018@3:03pm |
-| Mentors | Invited by GSOC | 2 | 2/27/2018@3:03pm |
-| Mentors | Accepted GSOC Invite | 1 | 2/27/2018@3:03pm |
-| Mentors/Backup | Accepted | 0 | 2/27/2018@3:16pm |
-| Students | Asked Specific Person | 0 | 2/27/2018@3:03pm |
-| Students | Invited by GSOC | 0 | 2/27/2018@3:03pm |
-| Students | Accepted GSOC Invite | 0 | 2/27/2018@3:03pm |
-| Project (Repo) Leaders | Default | 2 | 2/27/2018@3:03pm |
-| Tech Advisor/unofficial | Accepted | 1 | 2/27/2018@3:16pm |
+| Students/Mentors | Groups Asked | 5+ | 2/27/2018@3pm |
+| Students/Mentors | People Interested | 2 | 2/27/2018@3pm |
+| Mentors | Asked Specific Person  | 7  | 2/28/2018@8am |
+| Mentors | Invited by GSOC | 2 | 2/27/2018@3pm |
+| Mentors | Accepted GSOC Invite | 1 | 2/27/2018@3pm |
+| Mentors/Backup | Accepted | 0 | 2/27/2018@3pm |
+| OWASP Student Slots | Not Yet | Not Yet | 2/28/2018@8am |
+| Students | Asked Specific Person | Not Yet | 2/28/2018@8am |
+| Students | Invited by GSOC | Not Yet | 2/28/2018@8am |
+| Students | Accepted GSOC Invite | Not Yet | 2/28/2018@8am |
+| Project (Repo) Leaders | Default | 2 | 2/27/2018@3pm |
+| Tech Advisor/unofficial | Accepted | 1 | 2/27/2018@3pm |
