@@ -8,6 +8,7 @@
 | Mentors | Invited by GSOC | 2 | 2/27/2018@3pm |
 | Mentors | Accepted GSOC Invite | 1 | 2/27/2018@3pm |
 | Mentors/Backup | Accepted | 0 | 2/27/2018@3pm |
+| OWASP Ideas | Submitted | 21 | 3/1/2018@2pm |
 | OWASP Student Slots | Not Yet | Not Yet | 2/28/2018@8am |
 | Students | Asked Specific Person | Not Yet | 2/28/2018@8am |
 | Students | Invited by GSOC | Not Yet | 2/28/2018@8am |
