@@ -3,12 +3,12 @@
 | ROLES | STATE | Count | Date |
 | ----- | ----- | ----- | ---- |
 | Students/Mentors | Groups Asked | 5+ | 2/27/2018@3pm |
-| Mentors | Asked Specific Person  | 5  | 3/2/2018@11am |
+| Mentors | Asked Only Specific Person  | 4  | 3/2/2018@11am |
 | Mentors | Invited by GSOC | UNK | 3/2/2018@11am |
-| Mentors | Accepted GSOC Invite | 3 | 3/2/2018@11am |
+| Mentors | Accepted GSOC Invite | 4 | 3/2/2018@2pm |
 | Mentors/Backup | Accepted | 0 | 2/27/2018@3pm |
 | OWASP Ideas | Submitted | 21 | 3/1/2018@2pm |
-| GSOC Mentoring Organizations | Accepted | 212 | 3/1/2018@7pm |
+| GSOC Mentoring Orgs | Accepted | 212 | 3/1/2018@7pm |
 | Students | People Interested | 2 | 2/27/2018@3pm |
 | Students | Asked Specific Person | Not Yet | 2/28/2018|
 | OWASP Student Slots | Not Yet | Not Yet | 2/28/2018@8am |
