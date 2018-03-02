@@ -4,7 +4,7 @@
 | ----- | ----- | ----- | ---- |
 | Students/Mentors | Groups Asked | 5+ | 2/27/2018@3pm |
 | Students/Mentors | People Interested | 2 | 2/27/2018@3pm |
-| Mentors | Asked Specific Person  | 7  | 2/28/2018@8am |
+| Mentors | Asked Specific Person  | 5  | 3/2/2018@11am |
 | Mentors | Invited by GSOC | 2 | 2/27/2018@3pm |
 | Mentors | Accepted GSOC Invite | 2 | 3/2/2018@10am |
 | Mentors/Backup | Accepted | 0 | 2/27/2018@3pm |
