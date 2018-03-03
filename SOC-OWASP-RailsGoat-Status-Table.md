@@ -15,4 +15,4 @@
 | Students | Invited by GSOC | Not Yet | 2/28/2018@8am |
 | Students | Accepted GSOC Invite | Not Yet | 2/28/2018@8am |
 | Project (Repo) Leaders | Default | 2 | 2/27/2018@3pm |
-| Tech Advisor/unofficial | Accepted | 1 | 2/27/2018@3pm |
+| Tech Advisor/unofficial | Accepted | 2 | 3/3/2018@9am |
