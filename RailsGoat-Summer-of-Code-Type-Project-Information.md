@@ -24,22 +24,18 @@
    submit time-period (**March 12-27, 1018**), we encouraged you to read up about the
    RailsGoat SOC Initiative on this wiki page and follow the links under [OWASP/GSOC 2018 Initiative](https://www.owasp.org/index.php/GSoC).
      * We see that OWASP applied to GSOC 2018 and has been selected. We do not know yet how many students "slots" Google will give OWASP or if we will get any of the slots given.
-     * We hope to be a part of the OWASP GSOC Initiative and currently working to staff the ideas listed below.
-     * Here is the current [Draft Template: OWASP/GSOC Project Ideas](https://github.com/OWASP/railsgoat/wiki/OWASP-RailGoat-Idea-List). 
-**We will being moving this text to the above OWASP site** when we each idea is staffed and written up.
-
+     * We hope to be a part of the OWASP GSOC Initiative and currently working to staff the ideas listed below with mentors.
+     * See RailsGoat's idea at the end of this page: [OWASP/GSOC Project Idea Template](https://www.owasp.org/index.php/GSOC2018_Ideas).
  * Start thinking about the "idea" or ideas you want to work on.
-   You can pick one of the ones in this wiki or come up
-   with one yourself. You will be creating a proposal based
-   on the"idea" and submitting it to Google between March 12-27, 2018.
- * Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+   You can pick one of the ones in this wiki or come up with one yourself. You will be creating a proposal based on the"idea" and submitting it to Google between March 12-27, 2018.
+ * Here is your OWASP Slack invite: https://owasp.herokuapp.com Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
  * Get involve in RailsGoat community. Comment on a RailsGoat issue or submit a RailsGoat Pull Request.
  * Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
 
 # Our current Idea List for RailsGoat SOC Initiative
 
 We are collecting RailsGoat Summer of Code-Type project ideas. (**Please feel free to add more**)
-You can discuss the ideas posted here in our mailing list. Don't hesitate to send your original ideas as well!
+Don't hesitate to send your original ideas as well!
 Our current ideas have been posted to the [OWASP GOSC Idea wiki page](https://www.owasp.org/index.php/GSOC2018_Ideas)
 
 **NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
@@ -93,12 +89,14 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
    * TBD
  * OWASP Mentors for RailsGoat projects
    * [Frank Rietta](frank@rietta.com)
-   * [Ken Johnson](ken.johnson@owasp.org) - "potentially mentor"
-   * [Al Snow](jasnow@hotmail.com) - Non-Technical Mentor and GSOC/OWASP/RailsGoat Coordinator
+   * [Ken Johnson](ken.johnson@owasp.org)
+   * [Frank Rietta](frank@rietta.com)
+   * [John Poulin/forced_request](john.m.poulin@gmail.com)
  * OWASP Backup Mentors for RailsGoat projects
-   * TBD
+   * [Al Snow](jasnow@hotmail.com) - Non-Technical Mentor and GSOC/OWASP/RailsGoat Coordinator
  * OWASP RailsGoat Technical Advisors for RailsGoat projects (on-call but no regular duties)
-   * [Ken Johnson](ken.johnson@owasp.org) - OWASP RailsGoat Technical Advisor
+   * [Ken Johnson](ken.johnson@owasp.org)
+   * [Matt Robinson/brimstone](BRIMSTONE@THE.NARRO.WS)
  * RailsGoat "Application or Modular Maintainers"
    * [Contributors](https://railsgoat.cktricky.com)
  * "OWASP Project Leaders" for RailsGoat projects
