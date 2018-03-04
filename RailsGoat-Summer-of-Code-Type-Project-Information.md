@@ -28,12 +28,10 @@
      * See RailsGoat's idea at the end of this page: [OWASP/GSOC Project Idea Template](https://www.owasp.org/index.php/GSOC2018_Ideas).
  * Start thinking about the "idea" or ideas you want to work on.
    You can pick one of the ones in this wiki or come up with one yourself. You will be creating a proposal based on the"idea" and submitting it to Google between March 12-27, 2018.
- * Here is your OWASP Slack invite: https://owasp.herokuapp.com Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+ * Here is your OWASP Slack invite: https://owasp.herokuapp.com . Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat). Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
  * Get involve in RailsGoat community. Comment on a RailsGoat issue or submit a RailsGoat Pull Request.
- * Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
 
 # Our current Idea List for RailsGoat SOC Initiative
-
 We are collecting RailsGoat Summer of Code-Type project ideas. (**Please feel free to add more**)
 Don't hesitate to send your original ideas as well!
 Our current ideas have been posted to the [OWASP GOSC Idea wiki page](https://www.owasp.org/index.php/GSOC2018_Ideas)
