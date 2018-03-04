@@ -1,12 +1,30 @@
 # Mentors Getting Started with RailsGoat SOC Initiative
- 1. Here is your OWASP Slack invite: https://owasp.herokuapp.com
- 1. Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat). I encourage you to ask questions/give suggestions in RailsGoat Slack channel so we can get ready for student proposals in the near future.
+ 1. Here is your OWASP Slack invite: https://owasp.herokuapp.com . Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat). I encourage you to ask questions/give suggestions in RailsGoat Slack channel so we can get ready for student proposals in the near future.
  1. **Ask the [OWASP org administrator](claudia.aviles-casanovas@owasp.org) to send you an invitation** to set up a GSOC account before you can log in to the [GSOC website](https://summerofcode.withgoogle.com). 
  1. Register on [OWASP/GSOC Google Group](https://groups.google.com/forum/#!topic/owasp-gsoc/w9zPCaE7WvU) as specified in [OWASP/GSOC wiki](https://www.owasp.org/index.php/GSoC#Mentoring).
  1. Get involve in RailsGoat community. Comment on RailsGoat [issues](https://github.com/OWASP/railsgoat/issues), write up a new RailsGoat issue, or submit a [RailsGoat](https://github.com/OWASP/railsgoat) Pull Request, participant/monitor in RailsGoat Slack channel.
  1. Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
 
+# Students Getting Started with RailsGoat SOC Initiative
+ 1. We really appreciate your interest in the RailsGoat SOC Initiative.
+   While we wait for Google to open up the GSOC student proposal
+   submit time-period (**March 12-27, 1018**), we encouraged you to read up about the
+   RailsGoat SOC Initiative on this wiki page and follow the links under [OWASP/GSOC 2018 Initiative](https://www.owasp.org/index.php/GSoC).
+ 1. We see that OWASP applied to GSOC 2018 and has been selected. We do not know yet how many students "slots" Google will give OWASP or if we will get any of the slots given.
+ 1. We hope to be a part of the OWASP GSOC Initiative and currently working to staff the ideas listed below with mentors.
+ 1. Start thinking about the project "idea" or ideas you want to work on.
+   You can pick one of the ones listed at the end of this page: [OWASP/GSOC Project Ideas](https://www.owasp.org/index.php/GSOC2018_Ideas) or come up with one yourself. You will be creating a proposal based on the"idea" and submitting it to Google between March 12-27, 2018.
+ 1. Here is your OWASP Slack invite: https://owasp.herokuapp.com . Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat). Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+ 1. Get involve in RailsGoat community. Comment on a RailsGoat issue or submit a RailsGoat Pull Request.
+
+# Our current Idea List for RailsGoat SOC Initiative
+We are collecting RailsGoat Summer of Code-Type project ideas. **Please feel free to add more.**
+Don't hesitate to send your original ideas as well!
+Our current ideas have been posted to the [OWASP GOSC Idea wiki page](https://www.owasp.org/index.php/GSOC2018_Ideas)
+
 # Main 2018 GSOC Milestones
+ * **NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
+Hopefully we can be part of another SOC program. See possibles below.
  * Feb.12: OWASP and "Rails" projects were accepted to Google Summer of Code (GSOC).
  * Feb.15-Mar.11: Get Mentors for Railsgoat ideas. Students start to be involved in RailsGoat Community.
  * Mar.12-Mar.27: Students Apply for GSOC
@@ -16,28 +34,6 @@
    * More details at [GSOC Timeline](https://developers.google.com/open-source/gsoc/timeline)
  * Aug.21: GSOC Mentors submit final student evaluations
  * October: Mentor Summit at Google
-
-# Students Getting Started with RailsGoat SOC Initiative
-
- * We really appreciate your interest in the RailsGoat SOC Initiative.
-   While we wait for Google to open up the GSOC student proposal
-   submit time-period (**March 12-27, 1018**), we encouraged you to read up about the
-   RailsGoat SOC Initiative on this wiki page and follow the links under [OWASP/GSOC 2018 Initiative](https://www.owasp.org/index.php/GSoC).
-     * We see that OWASP applied to GSOC 2018 and has been selected. We do not know yet how many students "slots" Google will give OWASP or if we will get any of the slots given.
-     * We hope to be a part of the OWASP GSOC Initiative and currently working to staff the ideas listed below with mentors.
-     * See RailsGoat's idea at the end of this page: [OWASP/GSOC Project Idea Template](https://www.owasp.org/index.php/GSOC2018_Ideas).
- * Start thinking about the "idea" or ideas you want to work on.
-   You can pick one of the ones in this wiki or come up with one yourself. You will be creating a proposal based on the"idea" and submitting it to Google between March 12-27, 2018.
- * Here is your OWASP Slack invite: https://owasp.herokuapp.com . Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat). Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
- * Get involve in RailsGoat community. Comment on a RailsGoat issue or submit a RailsGoat Pull Request.
-
-# Our current Idea List for RailsGoat SOC Initiative
-We are collecting RailsGoat Summer of Code-Type project ideas. (**Please feel free to add more**)
-Don't hesitate to send your original ideas as well!
-Our current ideas have been posted to the [OWASP GOSC Idea wiki page](https://www.owasp.org/index.php/GSOC2018_Ideas)
-
-**NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
-Hopefully we can be part of another SOC program. See possibles below.
 
 # Ways to Communicate: (Sorted by preference)
  * Slack Channel: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
