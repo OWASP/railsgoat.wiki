@@ -4,7 +4,7 @@
 | ----- | ----- | ----- | ---- |
 | Project (Repo) Leaders | Default | 2 | 2/27/2018@3pm |
 | Students/Mentors | Groups Asked | 5+ | 2/27/2018@3pm |
-| Mentors | Asked Only Specific Person  | 4  | 3/2/2018@11am |
+| Mentors | Asked Specific Person  | 8  | 3/2/2018@11am |
 | Mentors | Invited by GSOC | UNK | 3/2/2018@11am |
 | Mentors | Accepted GSOC Invite | 4 | 3/2/2018@2pm |
 | Mentors/Backup | Accepted | 0 | 2/27/2018@3pm |
