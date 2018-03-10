@@ -8,7 +8,7 @@
 | Mentors | Invited by GSOC | 7 | 3/10/2018@5pm |
 | Mentors | Accepted GSOC Invite | 6 | 3/10/2018@5pm |
 | Mentors/Backup | Accepted | 0 | 2/27/2018@3pm |
-| Tech Advisor/unofficial | Accepted | DROPPED | 3/10/2018@5pm |
+| Tech Advisor/unofficial | Accepted | 2  | 3/10/2018@5pm |
 | GSOC Mentoring Orgs | Accepted | 212 | 3/1/2018@7pm |
 | OWASP Ideas | Submitted | 21 | 3/1/2018@2pm |
 | Students | People Interested | 1 | 2/27/2018@3pm |
