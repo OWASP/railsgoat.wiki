@@ -6,7 +6,7 @@
 | Students/Mentors | Groups Asked | 5+ | 2/27/2018@3pm |
 | Mentors | Asked Specific Person  | 8  | 3/2/2018@11am |
 | Mentors | Invited by GSOC | 7 | 3/10/2018@5pm |
-| Mentors | Accepted GSOC Invite | 6 | 3/2/2018@2pm |
+| Mentors | Accepted GSOC Invite | 6 | 3/10/2018@5pm |
 | Mentors/Backup | Accepted | 0 | 2/27/2018@3pm |
 | Tech Advisor/unofficial | Accepted | DROPPED | 3/10/2018@5pm |
 | GSOC Mentoring Orgs | Accepted | 212 | 3/1/2018@7pm |
