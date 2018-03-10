@@ -91,15 +91,15 @@ Past GSOC Projects: https://summerofcode.withgoogle.com/archive/
  * Students for RailsGoat projects
    * TBD
  * OWASP Mentors for RailsGoat projects
-   * [Frank Rietta](mailto: frank@rietta.com)
-   * [Ken Johnson](mailto: ken.johnson@owasp.org)
-   * [Frank Rietta](mailto: frank@rietta.com)
-   * [John Poulin/forced_request](mailto: john.m.poulin@gmail.com)
+   * [Frank Rietta](mailto:frank@rietta.com)
+   * [Ken Johnson](mailto:ken.johnson@owasp.org)
+   * [Frank Rietta](mailto:frank@rietta.com)
+   * [John Poulin/forced_request](mailto:john.m.poulin@gmail.com)
  * OWASP Backup Mentors for RailsGoat projects
-   * [Al Snow](mailto: jasnow@hotmail.com) - Non-Technical Mentor and GSOC/OWASP/RailsGoat Coordinator
+   * [Al Snow](mailto:jasnow@hotmail.com) - Non-Technical Mentor and GSOC/OWASP/RailsGoat Coordinator
  * OWASP RailsGoat Technical Advisors for RailsGoat projects (on-call but no regular duties)
-   * [Ken Johnson](mailto: ken.johnson@owasp.org)
-   * [Matt Robinson/brimstone](BRIMSTONE@THE.NARRO.WS)
+   * [Ken Johnson](mailto:ken.johnson@owasp.org)
+   * [Matt Robinson/brimstone](mailto:BRIMSTONE@THE.NARRO.WS)
  * RailsGoat "Application or Modular Maintainers"
    * [Contributors](https://railsgoat.cktricky.com)
  * "OWASP Project Leaders" for RailsGoat projects
