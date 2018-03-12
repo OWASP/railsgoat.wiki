@@ -1,6 +1,6 @@
 # Students Getting Started with RailsGoat SOC Initiative
  1. We really appreciate your interest in the RailsGoat SOC Initiative.
-   While we wait for Google to open up the GSOC student proposal
+   As Google has open up the GSOC student proposal
    submit time-period (**March 12-27, 1018**), we encouraged you to read up about the
    RailsGoat SOC Initiative on this wiki page and follow the links under [OWASP/GSOC 2018 Initiative](https://www.owasp.org/index.php/GSoC).
  1. We see that OWASP applied to GSOC 2018 and has been selected. We do not know yet how many students "slots" Google will give OWASP or if we will get any of the slots given.
