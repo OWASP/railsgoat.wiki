@@ -41,8 +41,24 @@ Hopefully we can be part of another SOC program. See possibles below.
  1. Here is your OWASP Slack invite: https://owasp.herokuapp.com . Introduce yourself in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat). I encourage you to ask questions/give suggestions in RailsGoat Slack channel so we can get ready for student proposals in the near future.
  1. **Ask the [OWASP org administrator](mailto:claudia.aviles-casanovas@owasp.org) to send you an invitation** to set up a GSOC account before you can log in to the [GSOC website](https://summerofcode.withgoogle.com). 
  1. Register on [OWASP/GSOC Google Group](https://groups.google.com/forum/#!topic/owasp-gsoc/w9zPCaE7WvU) as specified in [OWASP/GSOC wiki](https://www.owasp.org/index.php/GSoC#Mentoring).
- 1. Get involve in RailsGoat community. Comment on RailsGoat [issues](https://github.com/OWASP/railsgoat/issues), write up a new RailsGoat issue, or submit a [RailsGoat](https://github.com/OWASP/railsgoat) Pull Request, participant/monitor in RailsGoat Slack channel.
  1. Feel free to ask questions in the [RailsGoat Slack channel](https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat).
+ 1. Get involve in RailsGoat community. 
+* Read GSOC Mentor email
+* Bulletproof Rails setup instructions for GSOC Mentors or Students
+* Add more ideas from GSOC Mentors or Students
+* Add easy issues for GSOC Students
+* Recruit GSOC students
+* Help with GSOC student proposals
+* Practice top 10
+* Trying external tools with GSOC program
+* Participating in/monitoring RailsGoat Slack channel.
+
+Contribute to project by:
+ * Comment on RailsGoat [issues](https://github.com/OWASP/railsgoat/issues)
+ * Assigning yourself to [issues](https://github.com/OWASP/railsgoat/issues)
+ * Working [issues](https://github.com/OWASP/railsgoat/issues)
+ * Submitting a [RailsGoat](https://github.com/OWASP/railsgoat) Pull Request
+ * Writing up a new RailsGoat issue
 
 # Ways to Communicate: (Sorted by preference)
  * Slack Channel: https://owasp.slack.com/?redir=%2Fmessages%2Fproject-railsgoat
