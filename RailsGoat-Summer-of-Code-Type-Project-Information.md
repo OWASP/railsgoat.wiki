@@ -22,7 +22,7 @@ comments/questions/show interest to any GitHub issue with a GSOC tag.
 # Our current Idea List for RailsGoat SOC Initiative
 We are collecting RailsGoat Summer of Code-Type project ideas. **Please feel free to add more.**
 Don't hesitate to send your original ideas as well!
-Our current ideas have been posted to the [OWASP GOSC Idea wiki page](https://www.owasp.org/index.php/GSOC2018_Ideas)
+Our current ideas have been posted to the [OWASP GSOC Idea wiki page](https://www.owasp.org/index.php/GSOC2018_Ideas)
 
 # Main 2018 GSOC Milestones
  * **NOTE: As of today (1/30/2018), GSOC and RGSOC organization submit deadlines have passed.**
