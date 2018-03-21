@@ -3,7 +3,7 @@
    As Google has open up the GSOC student proposal
    submit time-period (**March 12-27, 1018**), we encouraged you to read up about the
    RailsGoat SOC Initiative on this wiki page and follow the links under [OWASP/GSOC 2018 Initiative](https://www.owasp.org/index.php/GSoC).
- 1. We see that OWASP applied to GSOC 2018 and has been selected. We do not know yet how many students "slots" Google will give OWASP or if we will get any of the slots given.
+ 1. We see that OWASP applied to GSOC 2018 and has been selected. We do not know yet how many students "slots" Google will give OWASP or if we will get any of the given slots.
  1. We hope to be a part of the OWASP GSOC Initiative and currently working to staff the ideas listed below with mentors.
  1. Start thinking about the project "idea" or ideas you want to work on.
    You can pick one of the ones listed at the end of this page: [OWASP/GSOC Project Ideas](https://www.owasp.org/index.php/GSOC2018_Ideas) or come up with one yourself. You will be creating a proposal based on the"idea" and submitting it to Google between March 12-27, 2018.
