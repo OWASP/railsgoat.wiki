@@ -1,3 +1,9 @@
+**3/24/2018: STUDENTS: Please do not forget and do not hesitate to upload a final copy of the proposal (in PDF format) ASAP.
+Later you can upload another modified final proposal, if needed, and it will override the first one.
+So, a final proposal is not final yet, until the submission time expires (on March 27).
+If you have not submitted a final proposal yet by that time (March 27), you
+will be automatically disqualified by the GSOC system.**
+
 # Students Getting Started with RailsGoat SOC Initiative
  1. We really appreciate your interest in the RailsGoat SOC Initiative.
    As Google has open up the GSOC student proposal
