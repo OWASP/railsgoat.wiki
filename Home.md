@@ -14,5 +14,3 @@
 [Rails 8 - Tutorials](./Rails-8-Tutorials) **← NEW!**
 
 [Rails 8 - What's Changed From Rails 5?](./Rails-8-Changes-From-Rails-5)
-
-[RailsGoat Summer of Code-Type Project Information](./RailsGoat-Summer-of-Code-Type-Project-Information)
