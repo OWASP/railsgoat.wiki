@@ -92,9 +92,9 @@ This is the response:
     X-Request-Id: 0ef6e5e91730bfecb9711c0ddad5cc7b
     X-Runtime: 0.008342
     Connection: close
-    
-    {"admin":false,"created_at":"2014-01-23T16:17:10Z","email":"jack@metacorp.com",
-    "first_name":"Jack","id":2,"last_name":"Mannino","password":"b46dd2888a0904972649cc880a93f4dd",
+
+    {"admin":false,"created_at":"2014-01-23T16:17:10Z","email":"john@metacorp.com",
+    "first_name":"John","id":2,"last_name":"Smith","password":"b46dd2888a0904972649cc880a93f4dd",
     "updated_at":"2014-01-23T16:17:10Z","user_id":2}
 
 We want to access this endpoint as an admin (user ID of 1). We will change our request so that we can emulate being and admin by prepending 1%0a:
@@ -121,9 +121,9 @@ The following is a response from the application (note - we get bonus points bec
     
     [{"admin":true,"created_at":"2014-01-23T16:17:10Z","email":"admin@metacorp.com","first_name":
     "Admin","id":1,"last_name":"","password":"c93ccd78b2076528346216b3b2f701e6","updated_at":"2014-01-23T16:17:10Z","user_id":1},
-    {"admin":false,"created_at":"2014-01-23T16:17:10Z","email":"jack@metacorp.com","first_name":"Jack","id":2,"last_name":"Mannino",
+    {"admin":false,"created_at":"2014-01-23T16:17:10Z","email":"john@metacorp.com","first_name":"John","id":2,"last_name":"Smith",
     "password":"b46dd2888a0904972649cc880a93f4dd","updated_at":"2014-01-23T16:17:10Z","user_id":2},{"admin":false,"created_at":
-    "2014-01-23T16:17:10Z","email":"jim@metacorp.com","first_name":"Jim","id":3,"last_name":"Manico","password":
+    "2014-01-23T16:17:10Z","email":"james@metacorp.com","first_name":"James","id":3,"last_name":"Anderson","password":
     "e1eb29f815193265b57d31bb4d9de140","updated_at":"2014-01-23T16:17:10Z","user_id":3},{"admin":false,
     "created_at":"2014-01-23T16:17:10Z","email":"mike@metacorp.com","first_name":"Mike","id":4,"last_name":"McCabe",
     "password":"df5d9020fa0f31adc4fd279020f587c8","updated_at":"2014-01-23T16:17:10Z","user_id":4},{"admin":false,"created_at":
