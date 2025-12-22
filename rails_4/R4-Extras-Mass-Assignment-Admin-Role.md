@@ -74,13 +74,13 @@ end
 
 ### Mass Assignment SOLUTION:
 
-The solution is fairly simple, remove the admin attribute from the attr_accessible method. The following code shows what we mean:
+The solution is fairly simple, replace the `permit!` method with an explicit allowlist of safe parameters. The following code shows what we mean:
 
 ```ruby
 # Note that the permit! method has been removed, and the correct syntax is used
 # Also note that normally we wouldn't need user_id to be passed in but we've done that
 # ...to demonstrate another vulnerability (guess you could call that a hint, huh?)
-            
+
 def user_params
   params.require(:user).permit(:email, :first_name, :last_name, :user_id, :password, :password_confirmation)
 end

@@ -1,17 +1,23 @@
 # Description
 
-The application allows the admin attribute of a User model to be set through a mass assignment call. This vulnerability exists because a developer has indicated it is acceptable to set or change the admin value through the use of the attr_accessible setting. Any action that uses mass assignment to create a user or modify a user's settings is susceptible to this attack which would allow vertical privilege escalation.
+The application allows the admin attribute of a User model to be set through a mass assignment call. This vulnerability exists because a developer has indicated it is acceptable for any parameters to be pushed into the model instantiation (clarified in the code below). Any time a developer decides to use the `permit!` method on parameters, this introduces a mass assignment issue. In this case, because the User model has an admin attribute, it introduces vertical privilege escalation vulnerability.
 
 # Bug
 
-The bug is introduced within app/models/user.rb, seen on line 3 (:admin):
+The bug is introduced within app/controllers/users_controller.rb file:
 
 ```ruby
-class User < ActiveRecord::Base
-  attr_accessible :email, :password, :admin, :password_confirmation, :first_name, :last_name
+def create
+  user = User.new(user_params)
 ```
 
-Any attribute added to the attr_accessible setting can be used during a mass assignment call. What this means is that conceptually, the following is allowed:
+```ruby
+def user_params
+  params.require(:user).permit!
+end
+```
+
+Any attribute (parameter) setting can be used during a mass assignment call when `permit!` is used. What this means is that conceptually, the following is allowed:
 
 ```ruby
 # Note the string "true"/"false" or 1/0, etc. can be added to specify the boolean attribute...
@@ -53,17 +59,14 @@ So when the request is received by the create method within the user controller 
 
 ```ruby
 def create
-  user = User.new(params[:user])
-  user.build_retirement(POPULATE_RETIREMENTS.shuffle.first)
-  user.build_paid_time_off(POPULATE_PAID_TIME_OFF.shuffle.first).schedule.build(POPULATE_SCHEDULE.shuffle.first)
-  user.build_work_info(POPULATE_WORK_INFO.shuffle.first)
-  user.performance.build(POPULATE_PERFORMANCE.shuffle.first)
+  user = User.new(user_params)
   if user.save
-    session[:user_id] = user.user_id
+    session[:user_id] = user.id
     redirect_to home_dashboard_index_path
   else
     @user = user
-    render :new
+    flash[:error] = user.errors.full_messages.to_sentence
+    redirect_to :signup
   end
 end
 ```
@@ -72,14 +75,16 @@ The last thing to mention here is that this can be done either through the signu
 
 ### Mass Assignment SOLUTION:
 
-The solution is fairly simple, remove the admin attribute from the attr_accessible method. The following code shows what we mean:
+The solution is fairly simple, replace the `permit!` method with an explicit allowlist of safe parameters. The following code shows what we mean:
 
 ```ruby
-# Note that the admin attr has been removed 
-            
-class User < ActiveRecord::Base
-  attr_accessible :email, :password, :password_confirmation, :first_name, :last_name
-```ruby
+# Note that the permit! method has been removed, and the correct syntax is used
+# Only safe attributes are explicitly permitted - admin is NOT included
+
+def user_params
+  params.require(:user).permit(:email, :first_name, :last_name, :password, :password_confirmation)
+end
+```
 
 # Hint
 
