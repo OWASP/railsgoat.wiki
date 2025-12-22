@@ -1,1 +1,1 @@
-[Mass Assignment - Admin role](./Extras-Mass-Assignment-Admin-Role)
+[Mass Assignment - Admin role](./Extras:-Mass-Assignment-Admin-Role)
